@@ -1,0 +1,6 @@
+{
+  "name": "StockFlow Retail — ระบบจัดการสต็อกและคลังสินค้า",
+  "description": "ระบบจัดการสต็อกและคลังสินค้าแบบ Real-time สำหรับร้านค้าปลีก พร้อมสแกน Barcode/QR Code บันทึกรับเข้า-เบิกจ่าย และแจ้งเตือนสินค้าใกล้หมดล่วงหน้า",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
